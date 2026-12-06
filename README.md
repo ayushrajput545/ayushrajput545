@@ -71,8 +71,9 @@ I'm a Computer Science student at IET Lucknow with over 1 year of internship exp
       <p>
         <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code>
         <code>pgvector</code> <code>LangChain</code> <code>LangGraph</code>
+        <code>Docker</code>
       </p>
-      <a href="https://youtu.be/IICkGENzIdg">Live Demo</a> 
+      <a href="https://youtu.be/IICkGENzIdg">Live Demo</a> · 
       <a href="https://github.com/ayushrajput545/NyayaAI">GitHub Repo</a>
     </td>
   </tr>
@@ -97,7 +98,7 @@ I'm a Computer Science student at IET Lucknow with over 1 year of internship exp
         <code>React.js</code> <code>TypeScript</code> <code>Node.js</code>
         <code>Python</code> <code>FastAPI</code> <code>MongoDB</code>
       </p>
-      <a href="https://hedging-frontened.vercel.app">Live Demo</a> 
+      <a href="https://hedging-frontened.vercel.app">Live Demo</a> · 
       <a href="https://github.com/ayushrajput545/hedging-platform-backend">GitHub Repo</a>
     </td>
   </tr>
