@@ -37,11 +37,12 @@
 
 I'm a Computer Science student at IET Lucknow with over 1 year of internship experience in backend and full-stack development. I enjoy building scalable applications, designing backend systems, solving engineering problems, and exploring practical applications of Generative AI.
 
-- 🎓 B.Tech in Computer Science & Engineering — IET Lucknow (CGPA: 8.41/10)
-- 💼 SDE Intern at CreditSea — Working on production systems serving 1M+ users.
+- 🎓 B.Tech in Computer Science & Engineering - IET Lucknow (CGPA: 8.41/10)
+- 💼 SDE Intern at CreditSea - Working on production systems serving 1M+ users.
 - ⚙️ Experienced in Node.js, TypeScript, React, Python, FastAPI, MongoDB, and Redis.
-- 🤖 Exploring RAG pipelines, AI agents, and LLM-powered applications.
-- 🏆 Smart India Hackathon 2025 — National Finalist.
+- 🤖 Experienced in RAG pipelines, AI agents, LLM integration, LangChain, and LangGraph.
+- 🏆 Smart India Hackathon 2025 - National Finalist.
+- 🏆 LeetCode Top 14% globally with a maximum contest rating of 1703.
 
 ---
 
@@ -60,46 +61,44 @@ I'm a Computer Science student at IET Lucknow with over 1 year of internship exp
         <code>MongoDB</code> <code>LangChain</code> <code>Pinecone</code>
       </p>
       <a href="https://studynotion-edtec.netlify.app/">Live Demo</a> ·
-      <a href="https://github.com/ayushrajput545/StudyNotion-Online-Learning-System">Source Code</a>
+      <a href="https://github.com/ayushrajput545/StudyNotion-Online-Learning-System">GitHub Repo</a>
     </td>
-    <td width="50%" valign="top">
-      <h3>💼 Jobsco</h3>
-      <p>
-        Full-stack job portal featuring role-based access for candidates and
-        recruiters, authentication, file storage, and subscription payments.
-      </p>
-      <p>
-        <code>Next.js</code> <code>MongoDB</code> <code>Clerk</code>
-        <code>Supabase</code> <code>Stripe</code>
-      </p>
-      <a href="https://jobsco-job-portal-app.vercel.app/">Live Demo</a> ·
-      <a href="https://github.com/ayushrajput545/Jobsco-Job-Portal-App">Source Code</a>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>⚖️ NyayaAI</h3>
       <p>
-        AI-powered Indian legal research platform using hybrid retrieval,
-        document intelligence, and citation-grounded RAG responses.
+        AI-powered Indian legal research platform using RAG, hybrid search, and multi-agent workflows to answer questions grounded in uploaded              legal documents.
       </p>
       <p>
         <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code>
         <code>pgvector</code> <code>LangChain</code> <code>LangGraph</code>
       </p>
-      <a href="https://github.com/ayushrajput545/NyayaAI">Source Code</a>
+      <a href="https://youtu.be/IICkGENzIdg">Live Demo</a> 
+      <a href="https://github.com/ayushrajput545/NyayaAI">GitHub Repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Multi-Agent Blog Generator</h3>
+      <p>
+        A LangGraph-powered multi-agent blog generator that researches topics, drafts and edits blog posts, and includes human review at each stage.
+      </p>
+      <p>
+        <code>Python</code> <code>LangChain</code> <code>LangGraph</code>
+        <code>Pydantic</code> <code>Jupyter Notebook</code>
+      </p>
+      <a href="https://github.com/ayushrajput545/Jobsco-Job-Portal-App">GitHub Repo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 DSA Instructor</h3>
+      <h3>Hedging Platform</h3>
       <p>
-        AI-powered DSA learning chatbot using RAG, query rewriting, semantic
-        search, and context-grounded multi-turn conversations.
+        A simulation platform that teaches farmers how to trade crops online. Farmers get ML-based price predictions (next 7 and 15 days), use them         to make trading decisions, and trade with FPOs and buyers.
       </p>
       <p>
-        <code>Next.js</code> <code>TypeScript</code> <code>Node.js</code>
-        <code>LangChain</code> <code>Pinecone</code> <code>Gemini</code>
+        <code>React.js</code> <code>TypeScript</code> <code>Node.js</code>
+        <code>Python</code> <code>FastAPI</code> <code>MongoDB</code>
       </p>
-      <a href="https://github.com/ayushrajput545/DSA-Instructor-RAG-based-AI-Chatbot">Source Code</a>
+      <a href="https://hedging-frontened.vercel.app">Live Demo</a> 
+      <a href="https://github.com/ayushrajput545/hedging-platform-backend">GitHub Repo</a>
     </td>
   </tr>
 </table>
