@@ -5,12 +5,14 @@
 </p>
 
 <h3 align="center">
-  Software Engineer | Backend & Full Stack Developer | AI/GenAI Enthusiast
+  Software Engineer | Backend & Full Stack Developer | GenAI Developer
 </h3>
 
 <!-- Animated Typing Text -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58D6D6&center=true&vCenter=true&width=600&lines=Building+Scalable+Backend+Systems;Full+Stack+Development;Exploring+Generative+AI+%26+AI+Agents" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58D6D6&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Full+Stack+Application+Development;Building+RAG+Pipelines+%26+AI+Agents" />
+</p>
 </p>
 
 <!-- Social Links -->
