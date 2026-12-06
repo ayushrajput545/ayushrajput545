@@ -51,7 +51,7 @@ I'm a Computer Science student at IET Lucknow with over 1 year of internship exp
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 StudyNotion</h3>
+      <h3>StudyNotion</h3>
       <p>
         Full-stack online learning management system with course management,
         instructor dashboards, Razorpay payments, and an AI-powered RAG chatbot.
@@ -64,7 +64,7 @@ I'm a Computer Science student at IET Lucknow with over 1 year of internship exp
       <a href="https://github.com/ayushrajput545/StudyNotion-Online-Learning-System">GitHub Repo</a>
     </td>
     <td width="50%" valign="top">
-      <h3>⚖️ NyayaAI</h3>
+      <h3>NyayaAI</h3>
       <p>
         AI-powered Indian legal research platform using RAG, hybrid search, and multi-agent workflows to answer questions grounded in uploaded              legal documents.
       </p>
@@ -108,7 +108,7 @@ I'm a Computer Science student at IET Lucknow with over 1 year of internship exp
 
 ## Experience
 
-### Software Development Engineer Intern — CreditSea
+### Software Development Engineer Intern - CreditSea
 October 2025 – Present
 
 - Developing backend services for fintech systems serving 1M+ users.
@@ -116,7 +116,7 @@ October 2025 – Present
 - Improved communication delivery latency by approximately 35%.
 - Working with Node.js, Express.js, TypeScript, MongoDB, and Redis.
 
-### Full Stack Developer Intern — BabyCode
+### Full Stack Developer Intern - BabyCode
 May 2025 – July 2025
 
 - Developed and maintained features for a live EdTech platform.
